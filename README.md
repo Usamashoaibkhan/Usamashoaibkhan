@@ -49,8 +49,6 @@ I enjoy building reliable software and turning raw data into useful insights. âœ
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:58a6ff,100:000000" width="100%"/>
-
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:58a6ff,100:000000" width="100%"/>
 
