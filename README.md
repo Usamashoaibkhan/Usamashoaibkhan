@@ -51,26 +51,6 @@ I enjoy building reliable software and turning raw data into useful insights. �
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:58a6ff,100:000000" width="100%"/>
 
-## 💼 Work Experience
-
-### 📊 Data Analyst Intern · Protech IT Zone
-<sub>📍 Multan, Pakistan &nbsp;·&nbsp; 🗓️ Sep 2025 – Jun 2026</sub>
-
-- 🔍 Performed exploratory data analysis (EDA) in **Python** using statistical techniques to clean, process and extract insights from raw operational datasets
-- 🗄️ Designed and optimized **SQL queries, stored procedures** and relational schemas for large application datasets
-- 🔗 Built **ETL / data integration pipelines** to combine multiple data sources while keeping data consistent and accurate
-- 🧹 Developed preprocessing workflows to detect logging anomalies, handle missing values and structure unstructured system logs
-- 📈 Created analytical datasets and connected them to **BI dashboards** for automated reporting
-
-### 💻 Associate .NET Developer · SID Software House
-<sub>📍 Lahore, Pakistan &nbsp;·&nbsp; 🗓️ May 2024 – Oct 2024</sub>
-
-- 🌐 Built and maintained web applications with **ASP.NET Core, C# and Entity Framework Core**
-- 🔌 Developed **RESTful APIs** and backend services
-- ⚡ Optimized **SQL Server** databases with efficient queries, joins and stored procedures
-- 🔐 Implemented authentication and clean, modular code following **SOLID principles**
-- 🐞 Debugged backend issues and managed code with **Git**
-- 🎨 Built responsive interfaces with HTML, CSS, Bootstrap and jQuery
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:58a6ff,100:000000" width="100%"/>
 
